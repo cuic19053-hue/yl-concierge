@@ -692,7 +692,7 @@ function documents(){
     ${head('users','名单与分房',btn('import','粘贴名单','upload','link',d.docs))}
     <div class="between actionbar">
     <span class="muted" id="roomSummary">${folio.roomSummary(d)}</span>
-    <div class="buttons">${btn('mock','模拟名单','','subtle',d.docs)}${btn('rooms','自动分房','','outline',d.docs||d.r.days==='1')}</div></div>
+    <div class="buttons">${btn('seatTrial','整组乘车','','outline')}${btn('mock','模拟名单','','subtle',d.docs)}${btn('rooms','自动分房','','outline',d.docs||d.r.days==='1')}</div></div>
     <div class="scroll list"><table class="roster"><thead><tr><th>姓名</th><th>类型</th><th>联络代号</th><th>房号</th><th></th></tr></thead>
     <tbody>${d.roster.map((x,i)=>`<tr>${['name','kind','contact','room'].map((k,j)=>{
       if(d.docs)return `<td>${h(k==='room'&&d.r.days==='1'?'—':x[k])}</td>`
@@ -1216,6 +1216,16 @@ async function action(code){
       download(d.id+'-'+Out.edition(d)+'-'+name,new Blob([html],{type:'text/html;charset=utf-8'}));break
     }
     case 'quoteZip':deliver('报价与成本',Out.quoteFiles(d,plan(),quote()));break
+    case 'seatTrial':{
+      if(!d.roster.length||d.roster.length!==YL.people(d.r))return fail('请先核对名单与团单人数')
+      const groups=new Map()
+      for(const [i,r] of d.roster.entries()){
+        const key=+d.r.days===1||!r.room.trim()?'single-'+i:'room-'+r.room.trim()
+        groups.set(key,(groups.get(key)||0)+1)
+      }
+      return window.ylOpenTrial({sizes:[...groups.values()].join(','),a:'',b:''},
+        '名册 '+d.roster.length+' 人，按首次出现顺序分组。同房暂作同行，未分房按单人。请先核实实际同行关系和合计人数，再填扣除保留席的净座位。')
+    }
     case 'mock':ask('重建模拟名单','将用当前人数生成虚构团员并自动分房，覆盖当前名单。','重建名单',()=>{d.roster=YL.assign(YL.mockRoster(d.r),d.r);render()});break
     case 'import':bulk();break
     case 'rooms':d.roster=YL.assign(d.roster,d.r);render();toast('已优先安排儿童和成人同房');break
