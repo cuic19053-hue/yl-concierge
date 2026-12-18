@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:17](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)**　十二个人十二个座，怎么坐不下？
+
+[![点击观看 06 定制行程与团务 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)
+
+00:00 确认团单　·　00:24 按房分组　·　00:52 调整车辆
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-concierge/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **06 · 座位够，同行家庭坐得下吗**　打开项目后按 Alt + T。总座位保持 12，把两车座位从 6 和 6 改成 8 和 4。
 
 合成样例核对　起初总数够却无法整组入座，调整后甲车两组、乙车一组。试算可导出并在本机复算，不改写业务单据。
