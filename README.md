@@ -4,13 +4,15 @@
 
 ## 演示视频
 
-**[▶ 观看演示 · 01:17](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)**　十二个人十二个座，怎么坐不下？
+**[下载有声 MP4 · 01:17](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)**　十二个人十二个座，怎么坐不下？
 
-[![点击观看 06 定制行程与团务 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)
+下方为全长静音演示，点击画面可下载有声版。
+
+[![全长静音演示 · 06 定制行程与团务 的演示视频](media/demo.webp)](https://raw.githubusercontent.com/cuic19053-hue/yl-concierge/main/media/demo.mp4)
 
 00:00 确认团单　·　00:24 按房分组　·　00:52 调整车辆
 
-1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-concierge/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+1080p · 中文合成旁白与字幕 · 合成业务样例　[封面](media/cover.jpg) · [SRT 字幕](media/demo.zh-CN.srt)
 
 ## 动手试算
 
